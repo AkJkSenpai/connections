@@ -33,19 +33,20 @@ juuri niin kuin ne kirjoitetaan.`,
     answers: [['kisu1'], ['kisu2'], ['kisu3']],
     successText: '',
   },
-  // 3. Rubiikinkuutio: a number code that is a date.
+  // 3. Rubiikinkuutio: a number code that is a date written as digits only,
+  //    e.g. 28.12 → 2812. Only the digits are accepted, not '28.12'.
   {
     path: '/9uaa4vyz',
     heading: '',
     text: 'TODO: vihje värikkäisiin betonikuutioihin ja ohjeet numerokoodiin.',
-    answers: [['2412', '24.12', '24.12.2026']],
+    answers: [['2812']], // TODO: the real date as digits
     successText: '',
   },
   // 4. Jääkaappikalenteri: the date from the cube is marked on the calendar.
   {
     path: '/bn7nd9sg',
     heading: '',
-    text: 'TODO: ohjeet jääkaappikalenteriin.',
+    text: 'Aikasemman tehtävän luku on päivämäärä',
     answers: [['kalenteri']],
     successText: '',
   },
