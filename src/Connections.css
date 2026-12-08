@@ -15,7 +15,7 @@
 /* Grid Item Styling */
 .item {
   height: 70px; /* Fixed height for uniform size */
-  border: 1px solid #ccc;
+  border: 1px solid #555;
   border-radius: 4px;
   cursor: pointer;
   display: flex;
@@ -26,7 +26,8 @@
   overflow: hidden; /* Prevent overflow */
   word-wrap: break-word;
   box-sizing: border-box;
-  background-color: #efefe7;
+  background-color: #3a3a3c;
+  color: #f0f0f0;
 }
 
 .item-text {
@@ -49,8 +50,9 @@
 }
 
 .item.selected {
-  background-color: #575850;
-  color: white;
+  background-color: #d9d9d0;
+  border-color: #d9d9d0;
+  color: #121212;
 }
 
 /* Buttons */
@@ -101,7 +103,7 @@
   width: 10px;
   height: 10px;
   margin-left: 5px;
-  background-color: #555;
+  background-color: #bbb;
   border-radius: 50%;
 }
 
@@ -116,14 +118,14 @@
 }
 
 .win-box {
-  background-color: #dff0d8;
-  color: #3c763d;
+  background-color: #1e3a1e;
+  color: #a5d6a7;
   border: 2px solid #4CAF50;
 }
 
 .lose-box {
-  background-color: #f8d7da;
-  color: #721c24;
+  background-color: #3d1a1d;
+  color: #f1a7ae;
   border: 2px solid #f44336;
 }
 
@@ -147,4 +149,28 @@
     width: 100%; /* Full-width buttons */
     font-size: 12px;
   }
+}
+
+/* Escape room additions */
+.win-clue {
+  margin: 0 auto 20px;
+  max-width: 400px;
+  font-size: 18px;
+  font-weight: bold;
+  white-space: pre-line;
+}
+
+.retry-button {
+  margin-bottom: 10px;
+  padding: 10px 20px;
+  font-size: 14px;
+  color: white;
+  background-color: #f44336;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.retry-button:hover {
+  background-color: #da190b;
 }

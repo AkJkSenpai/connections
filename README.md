@@ -1,6 +1,12 @@
 # Connections
 
-A React app built with [Vite](https://vite.dev).
+An escape room puzzle site, built with React and [Vite](https://vite.dev).
+
+## Escape room
+
+The pages are played in order: a poem at `/`, three more puzzle pages, then the Connections game. Each page shows a "Seuraava" button once it is solved. Every text, answer and page URL is in [`src/puzzles.js`](src/puzzles.js); answer checking ignores case, extra spaces and trailing dots, and multi-field pages accept the answers in any order.
+
+Pages after the start page live at random paths so they can't be guessed, and `vercel.json` sends every path to `index.html` so any of them can be opened directly.
 
 ## Setup
 
